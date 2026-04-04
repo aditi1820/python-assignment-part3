@@ -1,0 +1,3 @@
+Python is easy to learn
+APIs help fetch data
+Exception handling prevents crashes
